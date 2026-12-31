@@ -1,0 +1,1635 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shri Bhanuprakash P.V. College of Education (B.Ed.), S.H. Road, Honnali, Davanagere District, Karnataka. Affiliated to Davangere University."
+    />
+    <meta name="theme-color" content="#102B50" />
+    <title>
+      Shri Bhanuprakash P.V. College of Education (B.Ed.) | Honnali, Davanagere
+    </title>
+
+    <!-- ============ FAVICON / TAB LOGO ============ -->
+    <link rel="icon" type="image/png" href="Assets/College logo.jpeg" />
+    <link rel="apple-touch-icon" href="Assets/College logo.jpeg" />
+
+    <!-- ============ FONTS ============ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ============ FONT AWESOME 6 ============ -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- ============ STYLES ============ -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ============================================================
+     TOP UTILITY BAR
+     ============================================================ -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <div class="topbar__left">
+          <a class="topbar__link" href="mailto:bhanupv2013@gmail.com">
+            <i class="fa-solid fa-envelope"></i
+            ><span>bhanupv2013@gmail.com</span>
+          </a>
+          <a class="topbar__link" href="tel:+919845242894">
+            <i class="fa-solid fa-phone"></i><span>+91 98452 42894</span>
+          </a>
+        </div>
+        <div class="topbar__right">
+          <span class="topbar__badge"
+            ><i class="fa-solid fa-graduation-cap"></i> Affiliated to Davangere
+            University</span
+          >
+          <a
+            class="topbar__link"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://www.google.com/maps/dir/?api=1&destination=Honnali,+Davanagere+District,+Karnataka,+India"
+          >
+            <i class="fa-solid fa-diamond-turn-right"></i
+            ><span>Get Directions</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+     STICKY HEADER
+     ============================================================ -->
+    <header class="site-header" id="siteHeader">
+      <div class="container site-header__inner">
+        <!-- Brand / Logo -->
+        <a
+          href="#home"
+          class="brand"
+          aria-label="Shri Bhanuprakash P.V. College of Education — Home"
+        >
+          <span class="brand__mark" aria-hidden="true">
+            <img
+              src="Assets/College logo.jpeg"
+              alt="College Logo"
+              class="brand__img"
+            />
+          </span>
+          <span class="brand__text">
+            <span class="brand__title">SHRI BHANUPRAKASH P.V.</span>
+            <span class="brand__sub">College of Education (B.Ed.)</span>
+          </span>
+        </a>
+
+        <!-- Desktop / Mobile Navigation -->
+        <nav class="nav" id="mainNav" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#home">Home</a></li>
+            <li><a class="nav__link" href="#about">About Us</a></li>
+
+            <li class="nav__item has-dropdown">
+              <button
+                class="nav__link nav__toggle"
+                type="button"
+                aria-expanded="false"
+              >
+                Academics <i class="fa-solid fa-chevron-down nav__caret"></i>
+              </button>
+              <ul class="dropdown">
+                <li>
+                  <a href="#academics"
+                    ><i class="fa-solid fa-book-open-reader"></i> B.Ed.
+                    Programme</a
+                  >
+                </li>
+                <li>
+                  <a href="#academics"
+                    ><i class="fa-solid fa-chalkboard-user"></i> Teaching
+                    Practice</a
+                  >
+                </li>
+                <li>
+                  <a href="#academics"
+                    ><i class="fa-solid fa-users-rectangle"></i> Academic
+                    Activities</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li><a class="nav__link" href="#facilities">Facilities</a></li>
+            <li><a class="nav__link" href="#library">Library</a></li>
+            <li><a class="nav__link" href="#gallery">Gallery</a></li>
+            <li><a class="nav__link" href="#admissions">Admissions</a></li>
+            <li><a class="nav__link" href="#contact">Contact Us</a></li>
+          </ul>
+
+          <div class="nav__mobile-cta">
+            <button class="btn btn--gold btn--block" data-open-admission>
+              Admission Enquiry <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Header CTA + Hamburger -->
+        <div class="site-header__actions">
+          <button class="btn btn--gold btn--sm header-cta" data-open-admission>
+            Admission Enquiry <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay" hidden></div>
+
+    <main id="main">
+      <!-- ============================================================
+       HERO
+       ============================================================ -->
+      <section class="hero" id="home">
+        <div class="hero__bg">
+          <!-- REPLACE with: assets/images/college-building-1.jpg -->
+          <img
+            src="Assets/College front image.jpeg"
+            alt="Shri Bhanuprakash P.V. College of Education campus building"
+            loading="eager"
+          />
+          <span class="hero__overlay"></span>
+        </div>
+
+        <div class="container hero__inner">
+          <span class="pill pill--hero">
+            <i class="fa-solid fa-location-dot"></i>
+            Affiliated to Davangere University • Honnali, Davanagere
+          </span>
+
+          <h1 class="hero__title">
+            Welcome to <span class="hl">Shri Bhanuprakash P.V.</span> College of
+            Education
+          </h1>
+
+          <p class="hero__subtitle">
+            Empowering Future Educators Through Knowledge, Values and
+            Excellence.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#about" class="btn btn--gold btn--lg">
+              Explore Our College <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="btn btn--glass btn--lg" data-open-admission>
+              <i class="fa-solid fa-clipboard-list"></i> Admission Enquiry
+            </button>
+            <a href="#contact" class="btn btn--outline-light btn--lg">
+              <i class="fa-solid fa-paper-plane"></i> Contact Us
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       FLOATING 4-CARD PILLAR STRIP
+       ============================================================ -->
+      <div class="pillar-strip">
+        <div class="container pillar-strip__grid">
+          <article class="pillar-card reveal">
+            <span class="pillar-card__icon pillar-card__icon--blue"
+              ><i class="fa-solid fa-graduation-cap"></i
+            ></span>
+            <h3>B.Ed. Degree Programme</h3>
+            <p>
+              University-affiliated teacher education curriculum designed for
+              future educators.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-card__icon pillar-card__icon--gold"
+              ><i class="fa-solid fa-book-open-reader"></i
+            ></span>
+            <h3>Dedicated Library</h3>
+            <p>
+              A peaceful study and academic reference environment for student
+              teachers.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-card__icon pillar-card__icon--green"
+              ><i class="fa-solid fa-chalkboard-user"></i
+            ></span>
+            <h3>Practical Teaching</h3>
+            <p>
+              Classroom pedagogy and school internship training with guided
+              mentorship.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-card__icon pillar-card__icon--violet"
+              ><i class="fa-solid fa-building-columns"></i
+            ></span>
+            <h3>Honnali Campus</h3>
+            <p>
+              An accessible learning campus located on S.H. Road, Honnali,
+              Davanagere.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- ============================================================
+       ABOUT OUR COLLEGE — 3 COLUMN EDITORIAL LAYOUT
+       ============================================================ -->
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="about__grid">
+            <!-- LEFT: Photo + floating location pill -->
+            <div class="about__media reveal">
+              <figure class="about__figure">
+                <!-- REPLACE with: assets/images/college-building-2.jpg -->
+                <img
+                  src="Assets/College front image 2.jpeg"
+                  alt="College building view at Honnali campus"
+                  loading="lazy"
+                />
+                <figcaption class="about__location">
+                  <i class="fa-solid fa-location-dot"></i>
+                  S.H. Road, Honnali, Davanagere
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- CENTER: Narrative + Vision / Mission -->
+            <div class="about__content reveal">
+              <span class="eyebrow">About Our Institution</span>
+              <h2 class="section-title">
+                Shaping Dedicated Educators with
+                <span class="hl">Values &amp; Academic Rigor</span>
+              </h2>
+
+              <!-- EDITABLE PLACEHOLDER: replace with official institutional history/prospectus copy -->
+              <p class="lead">
+                Shri Bhanuprakash P.V. College of Education (B.Ed.) is a teacher
+                education institution located on S.H. Road, Honnali, in
+                Davanagere District, Karnataka. The college is affiliated to
+                Davangere University and is committed to preparing competent,
+                reflective and value-driven teachers for schools across the
+                region.
+              </p>
+              <p>
+                Our academic approach combines foundational educational theory
+                with supervised classroom practice. Student teachers engage with
+                pedagogy, curriculum design, child development and assessment
+                methodology, supported by a dedicated library and guided
+                mentorship from faculty.
+                <!-- EDITABLE PLACEHOLDER: add verified institutional details here -->
+              </p>
+
+              <div class="vm-grid">
+                <article class="vm-card vm-card--vision">
+                  <h3><i class="fa-solid fa-eye"></i> Vision</h3>
+                  <p>
+                    To nurture professionally competent, ethically grounded
+                    educators who inspire learning and contribute meaningfully
+                    to society.
+                  </p>
+                </article>
+                <article class="vm-card vm-card--mission">
+                  <h3><i class="fa-solid fa-bullseye"></i> Mission</h3>
+                  <p>
+                    To deliver quality teacher education through rigorous
+                    academics, practical classroom experience and continuous
+                    institutional improvement.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <!-- RIGHT: Institutional pillars stack -->
+            <aside class="about__pillars reveal">
+              <h3 class="about__pillars-title">Institutional Pillars</h3>
+
+              <article class="mini-card">
+                <span class="mini-card__icon"
+                  ><i class="fa-solid fa-graduation-cap"></i
+                ></span>
+                <div>
+                  <h4>Davangere University Affiliation</h4>
+                  <p>
+                    Programme aligned with university norms and academic
+                    standards.
+                  </p>
+                </div>
+              </article>
+
+              <article class="mini-card">
+                <span class="mini-card__icon"
+                  ><i class="fa-solid fa-heart"></i
+                ></span>
+                <div>
+                  <h4>Value-Based Teacher Training</h4>
+                  <p>
+                    Ethics, empathy and professional responsibility built into
+                    learning.
+                  </p>
+                </div>
+              </article>
+
+              <article class="mini-card">
+                <span class="mini-card__icon"
+                  ><i class="fa-solid fa-chalkboard-user"></i
+                ></span>
+                <div>
+                  <h4>Guided Classroom Practice</h4>
+                  <p>
+                    Structured teaching practice with faculty supervision and
+                    feedback.
+                  </p>
+                </div>
+              </article>
+
+              <article class="mini-card">
+                <span class="mini-card__icon"
+                  ><i class="fa-solid fa-hands-holding-child"></i
+                ></span>
+                <div>
+                  <h4>Supportive Academic Mentorship</h4>
+                  <p>
+                    Accessible guidance that supports every student teacher's
+                    growth.
+                  </p>
+                </div>
+              </article>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       PRINCIPAL'S CHAMBER
+       ============================================================ -->
+      <section class="section section--slate principal">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="eyebrow">Leadership</span>
+            <h2 class="section-title">
+              Principal's <span class="hl">Chamber</span>
+            </h2>
+            <p class="section-sub">
+              A space for academic leadership, administration and student
+              guidance.
+            </p>
+          </header>
+
+          <div class="principal__grid">
+            <figure
+              class="principal__media reveal"
+              data-lightbox-trigger
+              data-full="Assets/principal.jpeg"
+              data-caption="Principal's Chamber — Administrative Office"
+            >
+              <!-- REPLACE with: assets/images/principal-chamber.jpg -->
+              <img
+                src="Assets/principal.jpeg"
+                alt="Principal's Chamber at the college"
+                loading="lazy"
+              />
+              <span class="media-badge"
+                ><i class="fa-solid fa-expand"></i> Click to Enlarge</span
+              >
+            </figure>
+
+            <article class="principal__card reveal">
+              <span class="pill pill--soft"
+                ><i class="fa-solid fa-user-tie"></i> Academic Leadership</span
+              >
+              <h3>Academic Leadership &amp; Administration</h3>
+
+              <!-- EDITABLE PLACEHOLDER — DO NOT INVENT PRINCIPAL NAME / QUALIFICATIONS -->
+              <p class="placeholder-note">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <span
+                  ><strong>Editable placeholder:</strong> Add the Principal's
+                  official message, name and qualifications here once verified
+                  institutional copy is available.</span
+                >
+              </p>
+
+              <p>
+                The Principal's Chamber oversees academic planning, faculty
+                coordination, student welfare and institutional administration.
+                It serves as the point of contact for admissions guidance,
+                programme queries and parent–teacher communication.
+              </p>
+
+              <ul class="tick-list">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Academic planning
+                  &amp; programme coordination
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Faculty supervision
+                  and mentorship
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Student welfare and
+                  grievance support
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Institutional
+                  administration &amp; records
+                </li>
+              </ul>
+
+              <div class="principal__actions">
+                <button class="btn btn--navy" data-open-admission>
+                  <i class="fa-solid fa-phone"></i> Contact the Office
+                </button>
+                <a href="#contact" class="btn btn--ghost"
+                  >Visit Contact Page <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       ACADEMICS
+       ============================================================ -->
+      <section class="section academics" id="academics">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="eyebrow">Our Academic Focus</span>
+            <h2 class="section-title">
+              Programmes &amp; <span class="hl">Academic Practice</span>
+            </h2>
+            <p class="section-sub">
+              A structured teacher education pathway combining theory, pedagogy
+              and classroom experience.
+            </p>
+          </header>
+
+          <div class="academics__grid">
+            <article class="academic-card reveal">
+              <span class="academic-card__icon"
+                ><i class="fa-solid fa-graduation-cap"></i
+              ></span>
+              <h3>Bachelor of Education (B.Ed.)</h3>
+              <p>
+                The core two-year teacher education programme affiliated to
+                Davangere University.
+              </p>
+              <button class="link-btn" data-open-academic="bed">
+                Learn More <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </article>
+
+            <article class="academic-card reveal">
+              <span class="academic-card__icon"
+                ><i class="fa-solid fa-book-open-reader"></i
+              ></span>
+              <h3>Teacher Education &amp; Pedagogy</h3>
+              <p>
+                Foundational theory of learning, curriculum design and
+                instructional methods.
+              </p>
+              <button class="link-btn" data-open-academic="pedagogy">
+                Learn More <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </article>
+
+            <article class="academic-card reveal">
+              <span class="academic-card__icon"
+                ><i class="fa-solid fa-users-rectangle"></i
+              ></span>
+              <h3>Academic Activities &amp; Seminars</h3>
+              <p>
+                Workshops, seminars and peer discussions that strengthen
+                professional growth.
+              </p>
+              <button class="link-btn" data-open-academic="activities">
+                Learn More <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </article>
+
+            <article class="academic-card reveal">
+              <span class="academic-card__icon"
+                ><i class="fa-solid fa-chalkboard-user"></i
+              ></span>
+              <h3>School Teaching Practice</h3>
+              <p>
+                Supervised internship in schools with structured lesson planning
+                and feedback.
+              </p>
+              <button class="link-btn" data-open-academic="practice">
+                Learn More <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </article>
+
+            <article class="academic-card reveal">
+              <span class="academic-card__icon"
+                ><i class="fa-solid fa-seedling"></i
+              ></span>
+              <h3>Student-Teacher Development</h3>
+              <p>
+                Communication skills, ethics, reflection and holistic
+                professional readiness.
+              </p>
+              <button class="link-btn" data-open-academic="development">
+                Learn More <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       FACILITIES — PHOTO-TOPPED CARDS
+       ============================================================ -->
+      <section class="section section--slate facilities" id="facilities">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="eyebrow">Campus &amp; Infrastructure</span>
+            <h2 class="section-title">
+              Facilities &amp; <span class="hl">Learning Spaces</span>
+            </h2>
+            <p class="section-sub">
+              Click any card to explore photographs and details of that
+              facility.
+            </p>
+          </header>
+
+          <div class="facilities__grid">
+            <article
+              class="facility-card reveal"
+              data-facility="library"
+              tabindex="0"
+              role="button"
+              aria-label="Open Library details"
+            >
+              <div class="facility-card__media">
+                <!-- REPLACE with: assets/images/library-1.jpg -->
+                <img
+                  src="Assets/Library.jpeg"
+                  alt="College library reading area"
+                  loading="lazy"
+                />
+                <span class="facility-card__tag">Academic Resource</span>
+              </div>
+              <div class="facility-card__body">
+                <h3>Library</h3>
+                <p>
+                  Peaceful reading, reference and study environment for student
+                  teachers.
+                </p>
+                <span class="link-btn"
+                  >View Details <i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="facility-card reveal"
+              data-facility="classrooms"
+              tabindex="0"
+              role="button"
+              aria-label="Open Classrooms details"
+            >
+              <div class="facility-card__media">
+                <!-- REPLACE with a dedicated classroom photo if available -->
+                <img
+                  src="Assets/ClassRoom.jpeg"
+                  alt="Classroom learning space"
+                  loading="lazy"
+                />
+                <span class="facility-card__tag">Learning Space</span>
+              </div>
+              <div class="facility-card__body">
+                <h3>Classrooms</h3>
+                <p>
+                  Instructional spaces designed for lectures, discussions and
+                  pedagogy sessions.
+                </p>
+                <span class="link-btn"
+                  >View Details <i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="facility-card reveal"
+              data-facility="principal"
+              tabindex="0"
+              role="button"
+              aria-label="Open Principal's Chamber details"
+            >
+              <div class="facility-card__media">
+                <!-- REPLACE with: assets/images/principal-chamber.jpg -->
+                <img
+                  src="Assets/principal.jpeg"
+                  alt="Principal's Chamber office"
+                  loading="lazy"
+                />
+                <span class="facility-card__tag">Administration</span>
+              </div>
+              <div class="facility-card__body">
+                <h3>Principal's Chamber</h3>
+                <p>
+                  Administrative office for academic leadership and student
+                  guidance.
+                </p>
+                <span class="link-btn"
+                  >View Details <i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="facility-card reveal"
+              data-facility="campus"
+              tabindex="0"
+              role="button"
+              aria-label="Open College Campus details"
+            >
+              <div class="facility-card__media">
+                <!-- REPLACE with: assets/images/college-building-2.jpg -->
+                <img
+                  src="Assets/College front image.jpeg"
+                  alt="College campus building"
+                  loading="lazy"
+                />
+                <span class="facility-card__tag">Campus</span>
+              </div>
+              <div class="facility-card__body">
+                <h3>College Campus</h3>
+                <p>
+                  Located on S.H. Road, Honnali — accessible and focused on
+                  learning.
+                </p>
+                <span class="link-btn"
+                  >View Details <i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="facility-card reveal"
+              data-facility="activities"
+              tabindex="0"
+              role="button"
+              aria-label="Open Student Activities details"
+            >
+              <div class="facility-card__media">
+                <!-- REPLACE with: assets/images/student-group.jpg -->
+                <img
+                  src="Assets/Student Activities 1.jpeg"
+                  alt="Student teachers group activity"
+                  loading="lazy"
+                />
+                <span class="facility-card__tag">Student Life</span>
+              </div>
+              <div class="facility-card__body">
+                <h3>Student Activities</h3>
+                <p>
+                  Seminars, group discussions and co-curricular engagement for
+                  student teachers.
+                </p>
+                <span class="link-btn"
+                  >View Details <i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       DEDICATED LIBRARY SHOWCASE
+       ============================================================ -->
+      <section class="section library" id="library">
+        <div class="container">
+          <div class="library__grid">
+            <div class="library__content reveal">
+              <span class="eyebrow">Library</span>
+              <h2 class="section-title">
+                Library – A Centre for
+                <span class="hl">Knowledge and Learning</span>
+              </h2>
+              <p class="lead">
+                The college library provides a peaceful academic environment for
+                reading, reference and learning. It supports B.Ed. students in
+                developing their knowledge and professional teaching skills.
+              </p>
+
+              <ul class="tick-list">
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Quiet reading and
+                  study area
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Educational reference
+                  material
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Support for B.Ed.
+                  coursework
+                </li>
+                <li>
+                  <i class="fa-solid fa-circle-check"></i> Academic preparation
+                  space
+                </li>
+              </ul>
+
+              <button class="btn btn--gold btn--lg" id="exploreLibraryBtn">
+                Explore Library Gallery <i class="fa-solid fa-images"></i>
+              </button>
+            </div>
+
+            <div class="library__gallery reveal">
+              <figure
+                class="library__photo library__photo--main"
+                data-lightbox-trigger
+                data-full="Assets/Library.jpeg"
+                data-caption="Library — Reading &amp; Reference Area"
+              >
+                <!-- REPLACE with: assets/images/library-1.jpg -->
+                <img
+                  src="Assets/Library.jpeg"
+                  alt="Library reading area"
+                  loading="lazy"
+                />
+                <span class="media-badge"
+                  ><i class="fa-solid fa-expand"></i> Click to Enlarge</span
+                >
+              </figure>
+
+              <figure
+                class="library__photo library__photo--sub"
+                data-lightbox-trigger
+                data-full="Assets/Library 2.jpeg"
+                data-caption="Library — Study &amp; Reference Section"
+              >
+                <!-- REPLACE with: assets/images/library-2.jpg -->
+                <img
+                  src="Assets/Library 2.jpeg"
+                  alt="Library study section"
+                  loading="lazy"
+                />
+                <span class="media-badge"
+                  ><i class="fa-solid fa-expand"></i
+                ></span>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       PHOTO GALLERY
+       ============================================================ -->
+      <section class="section section--slate gallery" id="gallery">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="eyebrow">Photo Gallery</span>
+            <h2 class="section-title">
+              Life at <span class="hl">Our College</span>
+            </h2>
+            <p class="section-sub">
+              Browse authentic photographs of our campus, library and academic
+              spaces.
+            </p>
+          </header>
+
+          <div
+            class="gallery__filters reveal"
+            role="tablist"
+            aria-label="Gallery categories"
+          >
+            <button
+              class="filter-pill is-active"
+              data-filter="all"
+              role="tab"
+              aria-selected="true"
+            >
+              All
+            </button>
+            <button
+              class="filter-pill"
+              data-filter="building"
+              role="tab"
+              aria-selected="false"
+            >
+              College Building
+            </button>
+            <button
+              class="filter-pill"
+              data-filter="campus"
+              role="tab"
+              aria-selected="false"
+            >
+              Campus &amp; Students
+            </button>
+            <button
+              class="filter-pill"
+              data-filter="library"
+              role="tab"
+              aria-selected="false"
+            >
+              Library
+            </button>
+            <button
+              class="filter-pill"
+              data-filter="principal"
+              role="tab"
+              aria-selected="false"
+            >
+              Principal's Chamber
+            </button>
+          </div>
+
+          <div class="gallery__grid" id="galleryGrid">
+            <article
+              class="gallery-item reveal"
+              data-category="building"
+              data-full="Assets/College front image 2.jpeg"
+              data-caption="College Building — S.H. Road, Honnali"
+            >
+              <!-- REPLACE with: assets/images/college-building-1.jpg -->
+              <img
+                src="Assets/College front image 2.jpeg"
+                alt="College building front view"
+                loading="lazy"
+              />
+              <div class="gallery-item__overlay">
+                <span class="gallery-item__cat">College Building</span>
+                <h4>Main College Building</h4>
+                <span class="gallery-item__zoom"
+                  ><i class="fa-solid fa-expand"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="gallery-item reveal"
+              data-category="building"
+              data-full="Assets/College front image.jpeg"
+              data-caption="College Building — Campus View"
+            >
+              <!-- REPLACE with: assets/images/college-building-2.jpg -->
+              <img
+                src="Assets/College front image.jpeg"
+                alt="College campus exterior"
+                loading="lazy"
+              />
+              <div class="gallery-item__overlay">
+                <span class="gallery-item__cat">College Building</span>
+                <h4>Campus Exterior</h4>
+                <span class="gallery-item__zoom"
+                  ><i class="fa-solid fa-expand"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="gallery-item reveal"
+              data-category="library"
+              data-full="Assets/Library.jpeg"
+              data-caption="Library — Reading &amp; Reference Area"
+            >
+              <!-- REPLACE with: assets/images/library-1.jpg -->
+              <img
+                src="Assets/Library.jpeg"
+                alt="Library reading area"
+                loading="lazy"
+              />
+              <div class="gallery-item__overlay">
+                <span class="gallery-item__cat">Library</span>
+                <h4>Reading &amp; Reference Area</h4>
+                <span class="gallery-item__zoom"
+                  ><i class="fa-solid fa-expand"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="gallery-item reveal"
+              data-category="library"
+              data-full="Assets/Library 2.jpeg"
+              data-caption="Library — Study Section"
+            >
+              <!-- REPLACE with: assets/images/library-2.jpg -->
+              <img
+                src="Assets/Library 2.jpeg"
+                alt="Library study section"
+                loading="lazy"
+              />
+              <div class="gallery-item__overlay">
+                <span class="gallery-item__cat">Library</span>
+                <h4>Study Section</h4>
+                <span class="gallery-item__zoom"
+                  ><i class="fa-solid fa-expand"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="gallery-item reveal"
+              data-category="principal"
+              data-full="Assets/principal.jpeg"
+              data-caption="Principal's Chamber — Administrative Office"
+            >
+              <!-- REPLACE with: assets/images/principal-chamber.jpg -->
+              <img
+                src="Assets/principal.jpeg"
+                alt="Principal's Chamber"
+                loading="lazy"
+              />
+              <div class="gallery-item__overlay">
+                <span class="gallery-item__cat">Principal's Chamber</span>
+                <h4>Administrative Office</h4>
+                <span class="gallery-item__zoom"
+                  ><i class="fa-solid fa-expand"></i
+                ></span>
+              </div>
+            </article>
+
+            <article
+              class="gallery-item reveal"
+              data-category="campus"
+              data-full="Assets/Student Activities 1.jpeg"
+              data-caption="Student Teachers — Group Activity"
+            >
+              <!-- REPLACE with: assets/images/student-group.jpg -->
+              <img
+                src="Assets/Student Activities 1.jpeg"
+                alt="Student teachers group"
+                loading="lazy"
+              />
+              <div class="gallery-item__overlay">
+                <span class="gallery-item__cat">Campus &amp; Students</span>
+                <h4>Student Teachers</h4>
+                <span class="gallery-item__zoom"
+                  ><i class="fa-solid fa-expand"></i
+                ></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       NAVY ADMISSIONS BANNER
+       ============================================================ -->
+      <section class="admissions-banner" id="admissions">
+        <div class="container admissions-banner__inner">
+          <div class="admissions-banner__content reveal">
+            <span class="eyebrow eyebrow--gold">Admissions &amp; Enquiry</span>
+            <h2>
+              Start Your Journey Towards Becoming a
+              <span class="hl">Professional Educator</span>
+            </h2>
+            <p>
+              Interested in joining our B.Ed. programme? Contact our college for
+              admission-related information.
+            </p>
+
+            <ul class="checklist">
+              <li>
+                <i class="fa-solid fa-circle-check"></i> B.Ed. programme details
+                &amp; eligibility guidance
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i> Application process and
+                document checklist
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-check"></i> Direct phone and email
+                support
+              </li>
+            </ul>
+
+            <div class="admissions-banner__actions">
+              <button class="btn btn--gold btn--lg" data-open-admission>
+                Admission Enquiry <i class="fa-solid fa-arrow-right"></i>
+              </button>
+              <a
+                href="tel:+919845242894"
+                class="btn btn--outline-light btn--lg"
+              >
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+            </div>
+          </div>
+
+          <figure
+            class="admissions-banner__media reveal"
+            data-lightbox-trigger
+            data-full="Assets/College front image.jpeg"
+            data-caption="Student Teachers at the College"
+          >
+            <!-- REPLACE with: assets/images/student-group.jpg -->
+            <img
+              src="Assets/College front image.jpeg"
+              alt="Student teachers group at the college"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       DAVANGERE UNIVERSITY AFFILIATION STRIP
+       ============================================================ -->
+      <section class="section affiliation">
+        <div class="container">
+          <div class="affiliation__card reveal">
+            <div class="affiliation__logo">
+              <!-- REPLACE with: assets/images/davangere-university-logo.png (unmodified) -->
+              <img
+                src="Assets/Davanger University.jpeg"
+                alt="Davangere University logo"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="affiliation__text">
+              <span class="eyebrow">Affiliation</span>
+              <h3>Affiliated to Davangere University</h3>
+              <p>
+                Our B.Ed. programme is affiliated to Davangere University,
+                Karnataka. Programme structure and academic requirements follow
+                university norms.
+              </p>
+            </div>
+
+            <a
+              class="btn btn--navy"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://davangereuniversity.ac.in/"
+            >
+              Visit Davangere University
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       CONTACT + GOOGLE MAPS
+       ============================================================ -->
+      <section class="section section--slate contact" id="contact">
+        <div class="container">
+          <header class="section-head reveal">
+            <span class="eyebrow">Get in Touch</span>
+            <h2 class="section-title">
+              Contact <span class="hl">Our College</span>
+            </h2>
+            <p class="section-sub">
+              Reach out for admissions, programme details or general enquiries.
+            </p>
+          </header>
+
+          <div class="contact__grid">
+            <!-- LEFT: Details + Map -->
+            <div class="contact__info reveal">
+              <div class="contact-card">
+                <h3>
+                  <i class="fa-solid fa-building-columns"></i> Shri Bhanuprakash
+                  P.V. College of Education (B.Ed.)
+                </h3>
+                <p class="contact-card__address">
+                  <i class="fa-solid fa-location-dot"></i>
+                  S.H. Road, Honnali, Davanagere District, Karnataka, India.
+                </p>
+
+                <div class="contact-card__row">
+                  <span class="contact-card__label"
+                    ><i class="fa-solid fa-envelope"></i> Email</span
+                  >
+                  <a href="mailto:bhanupv2013@gmail.com"
+                    >bhanupv2013@gmail.com</a
+                  >
+                </div>
+
+                <div class="contact-card__row">
+                  <span class="contact-card__label"
+                    ><i class="fa-solid fa-phone"></i> Phone</span
+                  >
+                  <div class="phone-list">
+                    <a href="tel:+919845242894">+91 98452 42894</a>
+                    <a href="tel:+916362841031">+91 63628 41031</a>
+                    <a href="tel:+919481333717">+91 94813 33717</a>
+                    <a href="tel:+919164448522">+91 91644 48522</a>
+                    <a href="tel:+918310657391">+91 83106 57391</a>
+                  </div>
+                </div>
+
+                <a
+                  class="btn btn--gold btn--block"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href="https://maps.app.goo.gl/ZZx8PeWyRY5ophNU6"
+                >
+                  Get Directions <i class="fa-solid fa-diamond-turn-right"></i>
+                </a>
+              </div>
+
+              <div class="contact__map">
+                <iframe
+                  title="Google Map showing Honnali, Davanagere District, Karnataka"
+                  src="https://www.google.com/maps?q=Honnali,%20Davanagere%20District,%20Karnataka,%20India&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+
+            <!-- RIGHT: Validated Form -->
+            <div class="contact__form-wrap reveal">
+              <form class="contact-form" id="contactForm" novalidate>
+                <h3>Send an Enquiry</h3>
+                <p class="contact-form__hint">
+                  Fields marked with <span class="req">*</span> are required.
+                </p>
+
+                <div class="field">
+                  <label for="fullName"
+                    >Full Name <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                  />
+                  <small class="error" data-error-for="fullName"></small>
+                </div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="mobile"
+                      >Mobile Number <span class="req">*</span></label
+                    >
+                    <input
+                      type="tel"
+                      id="mobile"
+                      name="mobile"
+                      placeholder="10-digit mobile number"
+                      inputmode="numeric"
+                      maxlength="10"
+                      autocomplete="tel"
+                    />
+                    <small class="error" data-error-for="mobile"></small>
+                  </div>
+
+                  <div class="field">
+                    <label for="email"
+                      >Email Address <span class="req">*</span></label
+                    >
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                    />
+                    <small class="error" data-error-for="email"></small>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="subject"
+                    >Subject <span class="req">*</span></label
+                  >
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="e.g. B.Ed. Admission Enquiry"
+                  />
+                  <small class="error" data-error-for="subject"></small>
+                </div>
+
+                <div class="field">
+                  <label for="message"
+                    >Message <span class="req">*</span></label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your enquiry here..."
+                  ></textarea>
+                  <small class="error" data-error-for="message"></small>
+                </div>
+
+                <button type="submit" class="btn btn--navy btn--block btn--lg">
+                  Submit Enquiry <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+                <!-- Honest demo notice (shown after valid submit) -->
+                <div class="form-notice" id="formNotice" hidden>
+                  <p>
+                    <i class="fa-solid fa-circle-info"></i>
+                    <strong>This is a static front-end demonstration.</strong>
+                    Your message has <em>not</em> been sent to a server. Use the
+                    buttons below to send it instantly through your own email
+                    app or by phone.
+                  </p>
+                  <div class="form-notice__actions">
+                    <a
+                      class="btn btn--gold btn--sm"
+                      id="mailtoFallback"
+                      href="#"
+                    >
+                      <i class="fa-solid fa-envelope"></i> Send via Email App
+                    </a>
+                    <a class="btn btn--ghost btn--sm" href="tel:+919845242894">
+                      <i class="fa-solid fa-phone"></i> Call the College
+                    </a>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <div class="footer__brand">
+              <span class="brand__mark brand__mark--sm" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img">
+                  <path
+                    d="M24 2 L44.5 9.5 V25 C44.5 36 35.5 43.2 24 46 C12.5 43.2 3.5 36 3.5 25 V9.5 Z"
+                    fill="#E5B344"
+                  />
+                  <path
+                    d="M24 12 L36.5 17.2 L24 22.4 L11.5 17.2 Z"
+                    fill="#102B50"
+                  />
+                  <path
+                    d="M16.4 20.6 V27.2 C16.4 30.4 19.9 32.9 24 32.9 C28.1 32.9 31.6 30.4 31.6 27.2 V20.6 L24 23.8 Z"
+                    fill="#102B50"
+                    opacity=".85"
+                  />
+                </svg>
+              </span>
+              <div>
+                <h4>Shri Bhanuprakash P.V.</h4>
+                <span>College of Education (B.Ed.)</span>
+              </div>
+            </div>
+            <p class="footer__about">
+              Committed to quality teacher education through academic rigor,
+              practical classroom experience and value-based professional
+              development.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h5>Quick Links</h5>
+            <ul class="footer__links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#academics">Academics</a></li>
+              <li><a href="#facilities">Facilities</a></li>
+              <li><a href="#library">Library</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#admissions">Admissions</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h5>Contact Information</h5>
+            <ul class="footer__contact">
+              <li>
+                <i class="fa-solid fa-location-dot"></i> S.H. Road, Honnali,
+                Davanagere District, Karnataka, India.
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:bhanupv2013@gmail.com">bhanupv2013@gmail.com</a>
+              </li>
+            </ul>
+            <ul class="footer__phones">
+              <li>
+                <a href="tel:+919845242894"
+                  ><i class="fa-solid fa-phone"></i> +91 98452 42894</a
+                >
+              </li>
+              <li>
+                <a href="tel:+916362841031"
+                  ><i class="fa-solid fa-phone"></i> +91 63628 41031</a
+                >
+              </li>
+              <li>
+                <a href="tel:+919481333717"
+                  ><i class="fa-solid fa-phone"></i> +91 94813 33717</a
+                >
+              </li>
+              <li>
+                <a href="tel:+919164448522"
+                  ><i class="fa-solid fa-phone"></i> +91 91644 48522</a
+                >
+              </li>
+              <li>
+                <a href="tel:+918310657391"
+                  ><i class="fa-solid fa-phone"></i> +91 83106 57391</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h5>Affiliation</h5>
+            <div class="footer__affiliation">
+              <!-- REPLACE with: assets/images/davangere-university-logo.png -->
+              <img
+                src="Assets/Davanger University.jpeg"
+                alt="Davangere University logo"
+                loading="lazy"
+              />
+              <p>Affiliated to <strong>Davangere University</strong></p>
+              <a
+                class="footer__ext"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://davangereuniversity.ac.in/"
+              >
+                Visit University
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>
+            &copy; 2026 Shri Bhanuprakash P.V. College of Education. All Rights
+            Reserved. Developed & Designed by
+            <a
+              href="https://bhuvan-portfolio-nu.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="color: #e5b344"
+              >Bhuvan G R</a
+            >
+          </p>
+          <button class="footer__top-link" id="footerTop">
+            Back to Top <i class="fa-solid fa-arrow-up"></i>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============================================================
+     ADMISSION ENQUIRY MODAL
+     ============================================================ -->
+    <div
+      class="modal"
+      id="admissionModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="admissionModalTitle"
+      hidden
+    >
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog modal__dialog--narrow">
+        <button
+          class="modal__close"
+          type="button"
+          data-close-modal
+          aria-label="Close admission enquiry"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <header class="modal__head">
+          <span class="pill pill--soft"
+            ><i class="fa-solid fa-clipboard-list"></i> Admissions</span
+          >
+          <h2 id="admissionModalTitle">Admission Enquiry</h2>
+          <p>Reach our admission office directly using the options below.</p>
+        </header>
+
+        <div class="modal__body">
+          <section class="enquiry-block">
+            <h3><i class="fa-solid fa-phone-volume"></i> Call for Admission</h3>
+            <div class="call-grid">
+              <a class="call-btn" href="tel:+919845242894"
+                ><i class="fa-solid fa-phone"></i> 98452 42894</a
+              >
+              <a class="call-btn" href="tel:+916362841031"
+                ><i class="fa-solid fa-phone"></i> 63628 41031</a
+              >
+              <a class="call-btn" href="tel:+919481333717"
+                ><i class="fa-solid fa-phone"></i> 94813 33717</a
+              >
+              <a class="call-btn" href="tel:+919164448522"
+                ><i class="fa-solid fa-phone"></i> 91644 48522</a
+              >
+              <a class="call-btn" href="tel:+918310657391"
+                ><i class="fa-solid fa-phone"></i> 83106 57391</a
+              >
+            </div>
+          </section>
+
+          <section class="enquiry-block">
+            <h3>
+              <i class="fa-solid fa-envelope-open-text"></i> Email for Admission
+            </h3>
+            <div class="email-row">
+              <a
+                class="btn btn--navy btn--block"
+                href="mailto:bhanupv2013@gmail.com"
+              >
+                <i class="fa-solid fa-envelope"></i> bhanupv2013@gmail.com
+              </a>
+              <button
+                class="btn btn--ghost"
+                type="button"
+                id="copyEmailBtn"
+                data-email="bhanupv2013@gmail.com"
+              >
+                <i class="fa-regular fa-copy"></i> Copy Email
+              </button>
+            </div>
+          </section>
+
+          <p class="modal__note">
+            <i class="fa-solid fa-circle-info"></i>
+            Online application forms are not available on this website. Please
+            contact the college office directly for admission-related
+            information.
+          </p>
+
+          <button
+            class="btn btn--ghost btn--block"
+            type="button"
+            data-close-modal
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+     FACILITY DETAIL MODAL
+     ============================================================ -->
+    <div
+      class="modal"
+      id="facilityModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="facilityModalTitle"
+      hidden
+    >
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog">
+        <button
+          class="modal__close"
+          type="button"
+          data-close-modal
+          aria-label="Close facility details"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal__body" id="facilityModalBody">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+     ACADEMIC DETAIL MODAL
+     ============================================================ -->
+    <div
+      class="modal"
+      id="academicModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="academicModalTitle"
+      hidden
+    >
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog modal__dialog--narrow">
+        <button
+          class="modal__close"
+          type="button"
+          data-close-modal
+          aria-label="Close academic details"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal__body" id="academicModalBody">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+     FULL-SCREEN LIGHTBOX
+     ============================================================ -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Image viewer"
+      hidden
+    >
+      <button
+        class="lightbox__close"
+        type="button"
+        id="lightboxClose"
+        aria-label="Close image viewer"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <button
+        class="lightbox__nav lightbox__nav--prev"
+        type="button"
+        id="lightboxPrev"
+        aria-label="Previous image"
+      >
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <figure class="lightbox__figure">
+        <img id="lightboxImage" src="" alt="" />
+        <figcaption>
+          <span id="lightboxCaption"></span>
+          <span class="lightbox__counter" id="lightboxCounter"></span>
+        </figcaption>
+      </figure>
+
+      <button
+        class="lightbox__nav lightbox__nav--next"
+        type="button"
+        id="lightboxNext"
+        aria-label="Next image"
+      >
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- ============================================================
+     BACK TO TOP
+     ============================================================ -->
+    <button
+      class="back-to-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
